@@ -1,0 +1,1 @@
+"""TicketNest Discord support bot."""

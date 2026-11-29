@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+data/
+*.sqlite*
+*.db*
+*.log
+*.zip
+.venv/
+.runtime/
+__pycache__/
+.pytest_cache/
+release/
